@@ -1,28 +1,21 @@
 # Web Design & Development
 
-A collection of web development learning exercises and frontend experiments.
+A visual collection of frontend learning exercises by Avinash Dubey.
 
-## Focus
+## Design gallery
 
-- Web page structure and styling
-- Frontend development fundamentals
-- Practical UI development exercises
+| Preview 1 | Preview 2 |
+| --- | --- |
+| ![Design screenshot 1](Screenshot%20%286%29.png) | ![Design screenshot 2](Screenshot%20%288%29.png) |
 
-## Getting started
+The original repository contains two PNG design screenshots, not the underlying application source. This gallery preserves them without presenting them as a deployed application.
 
-```bash
-git clone https://github.com/the999-Avinash/WebDesigining_development.git
-cd WebDesigining_development
-```
+## Verification
 
-Inspect each exercise for its entry point and dependencies. Individual setup commands and demos have not yet been verified.
+Run `python3 tests/check_assets.py`. CI validates the PNG signatures, chunk integrity and dimensions of both original assets. This is an asset integrity check, not a UI functionality test.
 
-## Development roadmap
+## Next milestone
 
-- Catalog exercises and document their setup
-- Add screenshots and demos where available
-- Review responsive layouts and accessibility
+Restore the original HTML, CSS and JavaScript to make the designs runnable and enable browser accessibility and responsive tests.
 
-## Author
-
-[Avinash Dubey](https://github.com/the999-Avinash)
+[GitHub profile](https://github.com/the999-Avinash)
